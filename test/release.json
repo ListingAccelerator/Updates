@@ -1,0 +1,9 @@
+{
+ "version": "2.25.29.1",
+ "zip": "ListingAccelerator-2.25.29.1.zip",
+ "notes": [
+  "Test: adds the Lotti button and the test-computer switch (owner's key only)."
+ ],
+ "critical": false,
+ "published": "2026-12-03"
+}
