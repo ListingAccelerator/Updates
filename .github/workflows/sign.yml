@@ -2,7 +2,7 @@ name: Sign the update
 on:
   push:
     branches: [main]
-    paths: ["stable/release.json"]
+    paths: ["stable/release.json", "test/release.json"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,5 +24,6 @@ jobs:
           git config user.name "Listing Accelerator"
           git config user.email "sales@automotivesalesaccelerator.com"
           git add stable/latest.json stable/latest.json.sig
+          if [ -f test/latest.json ]; then git add test/latest.json test/latest.json.sig; fi
           git diff --cached --quiet || git commit -m "Signed update $(python -c 'import json;print(json.load(open("stable/release.json"))["version"])')"
           git push
