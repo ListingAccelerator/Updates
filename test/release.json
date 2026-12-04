@@ -1,8 +1,8 @@
 {
- "version": "2.25.29.5",
- "zip": "ListingAccelerator-2.25.29.5.zip",
+ "version": "2.25.29.6",
+ "zip": "ListingAccelerator-2.25.29.6.zip",
  "notes": [
-  "Lotti: your trade words, local or a ways off, sight unseen only if far or they insist, hears trades"
+  "Lotti: sends the vehicle's CARFAX report when asked about accidents or history"
  ],
  "critical": false,
  "published": "2026-12-03"
