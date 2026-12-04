@@ -1,9 +1,9 @@
 {
- "version": "2.25.29.4",
+ "version": "2.25.29.5",
  "notes": [
-  "Lotti: no website link, asks what caught their eye while checking, capitalizes names"
+  "Lotti: your trade words, local or a ways off, sight unseen only if far or they insist, hears trades"
  ],
- "zip": "ListingAccelerator-2.25.29.4.zip",
- "sha256": "b0f2d4343fb2f51071b148b8a398080846db5c0d8e29d105285bbfdf2a92c68f",
+ "zip": "ListingAccelerator-2.25.29.5.zip",
+ "sha256": "4bc394033c1ec71d66775c8cdedfbe3740d4cd849374f42c0914bb9cf052fc46",
  "critical": false
 }
