@@ -1,9 +1,13 @@
 {
- "version": "2.25.29.7",
- "zip": "ListingAccelerator-2.25.29.7.zip",
+ "version": "2.25.29.8",
+ "zip": "ListingAccelerator-2.25.29.8.zip",
  "notes": [
-  "Lotti: says who she is on her first message only"
+  "Lotti: New customer fills itself from the chat open in Chrome",
+  "Lotti: customers are real unless you tick Practice",
+  "Lotti AI heading at the top",
+  "Lotti: answers delivery questions and asks where to deliver",
+  "Lotti: leaves Facebook's quick-reply box out of their messages"
  ],
  "critical": false,
- "published": "2026-12-03"
+ "published": "2026-12-04"
 }
