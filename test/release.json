@@ -1,8 +1,9 @@
 {
- "version": "2.25.29.10",
- "zip": "ListingAccelerator-2.25.29.10.zip",
+ "version": "2.25.29.11",
+ "zip": "ListingAccelerator-2.25.29.11.zip",
  "notes": [
-  "Lotti: asks what interested them, price or the vehicle, if they have not answered"
+  "Lotti: answers from the vehicle's page on the website",
+  "Lotti: never says AWD or 4x4 unless the website does"
  ],
  "critical": false,
  "published": "2026-12-04"
