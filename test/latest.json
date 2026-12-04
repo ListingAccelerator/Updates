@@ -1,9 +1,10 @@
 {
- "version": "2.25.29.1",
+ "version": "2.25.29.2",
  "notes": [
-  "Test: adds the Lotti button and the test-computer switch (owner's key only)."
+  "Test: Lotti Me/JT choice, greeting fixes, right-click copy and paste, books and learning",
+  "Test: Marketplace helper fills name, phone and email, works on the pop-up chat, and has the Who is this card"
  ],
- "zip": "ListingAccelerator-2.25.29.1.zip",
- "sha256": "0d33cd4518670255b001de6492fdd4862f93e50362ce3d12f13363465c7c2342",
+ "zip": "ListingAccelerator-2.25.29.2.zip",
+ "sha256": "64b0bbc2d1a4c8671fb70fff538113e348bd6ddfe958848bda7bad1b9419cf3c",
  "critical": false
 }
