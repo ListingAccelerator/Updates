@@ -1,10 +1,9 @@
 {
- "version": "2.25.29.2",
+ "version": "2.25.29.3",
  "notes": [
-  "Test: Lotti Me/JT choice, greeting fixes, right-click copy and paste, books and learning",
-  "Test: Marketplace helper fills name, phone and email, works on the pop-up chat, and has the Who is this card"
+  "Test: chat reading for the new Chrome helper, on for your test computer only"
  ],
- "zip": "ListingAccelerator-2.25.29.2.zip",
- "sha256": "64b0bbc2d1a4c8671fb70fff538113e348bd6ddfe958848bda7bad1b9419cf3c",
+ "zip": "ListingAccelerator-2.25.29.3.zip",
+ "sha256": "be304a0d1bf285c0fa042764f2ce17240cb4fdb8e4c85efdac99eaa03dc75fb2",
  "critical": false
 }
