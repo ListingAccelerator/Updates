@@ -1,10 +1,9 @@
 {
- "version": "2.25.29.9",
+ "version": "2.25.29.10",
  "notes": [
-  "Lotti: never says a vehicle is on the lot before you check",
-  "Lotti: no more doubled sentence"
+  "Lotti: asks what interested them, price or the vehicle, if they have not answered"
  ],
- "zip": "ListingAccelerator-2.25.29.9.zip",
- "sha256": "eb75b962d5c7f20baeda129485b7d7e85d7d4cfeba11c6fe19498fa0a7545b2b",
+ "zip": "ListingAccelerator-2.25.29.10.zip",
+ "sha256": "89c2c9bdd8622f5328e51b7501a8d52877cf9b7459d305397013318aa6d15621",
  "critical": false
 }
