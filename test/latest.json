@@ -1,10 +1,9 @@
 {
- "version": "2.25.29.11",
+ "version": "2.25.29.12",
  "notes": [
-  "Lotti: answers from the vehicle's page on the website",
-  "Lotti: never says AWD or 4x4 unless the website does"
+  "Lotti: shows AWD or 4x4 choices when they need one and this vehicle doesn't have it"
  ],
- "zip": "ListingAccelerator-2.25.29.11.zip",
- "sha256": "ddde856341225391b97d100caac46729995c2a4a214eef0c72cdf860fdfec801",
+ "zip": "ListingAccelerator-2.25.29.12.zip",
+ "sha256": "782ed63456282dc484018762b8df2737528d39a6d22376f77dbdc3cd6321afd1",
  "critical": false
 }
