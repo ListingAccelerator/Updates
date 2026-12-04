@@ -1,8 +1,8 @@
 {
- "version": "2.25.29.6",
- "zip": "ListingAccelerator-2.25.29.6.zip",
+ "version": "2.25.29.7",
+ "zip": "ListingAccelerator-2.25.29.7.zip",
  "notes": [
-  "Lotti: sends the vehicle's CARFAX report when asked about accidents or history"
+  "Lotti: says who she is on her first message only"
  ],
  "critical": false,
  "published": "2026-12-03"
