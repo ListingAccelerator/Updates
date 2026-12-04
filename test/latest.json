@@ -1,11 +1,10 @@
 {
- "version": "2.25.29.14",
+ "version": "2.25.29.15",
  "notes": [
-  "New: Lotti AI 'What to say' writes your text, email or call script, with the next step.",
-  "Lotti uses an answer you taught her only when it fits that customer's chat, or rewords it to fit.",
-  "Lotti no longer asks a question you already asked in the usual words."
+  "What to say now knows today's date.",
+  "For an old conversation it writes a fresh check-in and tells you how many days it has been."
  ],
- "zip": "ListingAccelerator-2.25.29.14.zip",
- "sha256": "735d9eee682ee40a9ad3d42a172182057b57491f2cbd2f9dc9f0181f8b16df12",
+ "zip": "ListingAccelerator-2.25.29.15.zip",
+ "sha256": "df2c43a693485ecba0310929f09641424f448d763e6383add7eb77909abada90",
  "critical": false
 }
