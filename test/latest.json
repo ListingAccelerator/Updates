@@ -1,9 +1,9 @@
 {
- "version": "2.25.29.3",
+ "version": "2.25.29.4",
  "notes": [
-  "Test: chat reading for the new Chrome helper, on for your test computer only"
+  "Lotti: no website link, asks what caught their eye while checking, capitalizes names"
  ],
- "zip": "ListingAccelerator-2.25.29.3.zip",
- "sha256": "be304a0d1bf285c0fa042764f2ce17240cb4fdb8e4c85efdac99eaa03dc75fb2",
+ "zip": "ListingAccelerator-2.25.29.4.zip",
+ "sha256": "b0f2d4343fb2f51071b148b8a398080846db5c0d8e29d105285bbfdf2a92c68f",
  "critical": false
 }
