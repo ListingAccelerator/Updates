@@ -1,9 +1,10 @@
 {
- "version": "2.25.29.10",
+ "version": "2.25.29.11",
  "notes": [
-  "Lotti: asks what interested them, price or the vehicle, if they have not answered"
+  "Lotti: answers from the vehicle's page on the website",
+  "Lotti: never says AWD or 4x4 unless the website does"
  ],
- "zip": "ListingAccelerator-2.25.29.10.zip",
- "sha256": "89c2c9bdd8622f5328e51b7501a8d52877cf9b7459d305397013318aa6d15621",
+ "zip": "ListingAccelerator-2.25.29.11.zip",
+ "sha256": "ddde856341225391b97d100caac46729995c2a4a214eef0c72cdf860fdfec801",
  "critical": false
 }
