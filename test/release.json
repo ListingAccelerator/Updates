@@ -1,12 +1,9 @@
 {
- "version": "2.25.29.8",
- "zip": "ListingAccelerator-2.25.29.8.zip",
+ "version": "2.25.29.9",
+ "zip": "ListingAccelerator-2.25.29.9.zip",
  "notes": [
-  "Lotti: New customer fills itself from the chat open in Chrome",
-  "Lotti: customers are real unless you tick Practice",
-  "Lotti AI heading at the top",
-  "Lotti: answers delivery questions and asks where to deliver",
-  "Lotti: leaves Facebook's quick-reply box out of their messages"
+  "Lotti: never says a vehicle is on the lot before you check",
+  "Lotti: no more doubled sentence"
  ],
  "critical": false,
  "published": "2026-12-04"
