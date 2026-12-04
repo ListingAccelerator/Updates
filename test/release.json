@@ -1,8 +1,10 @@
 {
- "version": "2.25.29.12",
- "zip": "ListingAccelerator-2.25.29.12.zip",
+ "version": "2.25.29.13",
+ "zip": "ListingAccelerator-2.25.29.13.zip",
  "notes": [
-  "Lotti: shows AWD or 4x4 choices when they need one and this vehicle doesn't have it"
+  "CRM: group buttons (Walk-in, Service, Facebook, Phone, Cars.com, Instagram, KBB, CarGurus, Autotrader, Carfax, or add your own)",
+  "CRM: Bring in a list from a CSV file or pasted text; nothing saves until you press Save",
+  "Lotti tells you whether she learned your answer, and why not"
  ],
  "critical": false,
  "published": "2026-12-04"
