@@ -1,9 +1,8 @@
 {
- "version": "2.25.29.16",
- "zip": "ListingAccelerator-2.25.29.16.zip",
+ "version": "2.25.29.17",
+ "zip": "ListingAccelerator-2.25.29.17.zip",
  "notes": [
-  "Lotti now learns everything you type, including numbers, days and vehicle details.",
-  "Phone numbers and emails are left out, and she words those specifics fresh for the next customer."
+  "The 'Another vehicle' box on a customer card now tells you when a stock number isn't on any of your stores' lists, and what to do, instead of staying blank."
  ],
  "critical": false,
  "published": "2026-12-05"
