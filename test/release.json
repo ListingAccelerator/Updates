@@ -1,10 +1,10 @@
 {
- "version": "2.25.29.15",
- "zip": "ListingAccelerator-2.25.29.15.zip",
+ "version": "2.25.29.16",
+ "zip": "ListingAccelerator-2.25.29.16.zip",
  "notes": [
-  "What to say now knows today's date.",
-  "For an old conversation it writes a fresh check-in and tells you how many days it has been."
+  "Lotti now learns everything you type, including numbers, days and vehicle details.",
+  "Phone numbers and emails are left out, and she words those specifics fresh for the next customer."
  ],
  "critical": false,
- "published": "2026-12-04"
+ "published": "2026-12-05"
 }
