@@ -1,11 +1,9 @@
 {
- "version": "2.27.0",
+ "version": "2.27.1",
  "notes": [
-  "New: My day. At the top of Accelerator CRM, Lotti lists who needs a follow-up today and why: appointments, messages waiting on your answer, follow-ups due, and customers who have gone quiet.",
-  "New: Ask Lotti. Type a question about your customers, like Who asked about a truck last week? She answers from your list. She only looks and never sends anything.",
-  "The instructions explain both."
+  "Chat reading is now on for everyone with the Chrome helper: Lotti reads the Marketplace chat you have open, both sides, to fill in the New customer box. It stays on your computer and saves only when you press save."
  ],
- "zip": "ListingAccelerator-2.27.0.zip",
- "sha256": "13ca52797179efb843f167d833d18d8b11ca75680e7fd3c2f93b12da8322b1c1",
+ "zip": "ListingAccelerator-2.27.1.zip",
+ "sha256": "b25fde41993296c61c3cd675d1a8159e286a86ec2f31872075459283daf93f1b",
  "critical": false
 }
