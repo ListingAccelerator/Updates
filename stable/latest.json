@@ -1,9 +1,9 @@
 {
- "version": "2.27.1",
+ "version": "2.27.2",
  "notes": [
-  "Chat reading is now on for everyone with the Chrome helper: Lotti reads the Marketplace chat you have open, both sides, to fill in the New customer box. It stays on your computer and saves only when you press save."
+  "Ask Lotti now sees when each customer was added, so people who came in this week with no contact yet show up when you ask who you got in the last 7 days."
  ],
- "zip": "ListingAccelerator-2.27.1.zip",
- "sha256": "b25fde41993296c61c3cd675d1a8159e286a86ec2f31872075459283daf93f1b",
+ "zip": "ListingAccelerator-2.27.2.zip",
+ "sha256": "6da8f8e4d8daf931389cc484047806595db676b342967f547db910bfe43f649b",
  "critical": false
 }
