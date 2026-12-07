@@ -1,10 +1,11 @@
 {
- "version": "2.26.0",
- "zip": "ListingAccelerator-2.26.0.zip",
+ "version": "2.26.1",
+ "zip": "ListingAccelerator-2.26.1.zip",
  "notes": [
+  "New: Lotti AI, your assistant that writes the reply for you to read and send. She learns from everything you type. Press the Lotti button at the top. She needs the free Google Gemini key (Integrations, then AI settings).",
   "New: customer groups (Walk-in, Service, Facebook, Phone, Cars.com, Instagram, KBB, CarGurus, Autotrader, Carfax, or your own) and a Bring in a list button to load customers from a file.",
   "New: a What to say button on each customer that writes a text, email or call script for you to send.",
-  "The instructions have a new Lotti AI section (owner test only)."
+  "The instructions have a new Lotti AI section."
  ],
  "critical": false,
  "published": "2026-12-07"
