@@ -1,9 +1,11 @@
 {
- "version": "2.25.29",
- "zip": "ListingAccelerator-2.25.29.zip",
+ "version": "2.26.0",
+ "zip": "ListingAccelerator-2.26.0.zip",
  "notes": [
-  "New: four free Christmas music tracks for your walkaround videos. Jingle Bells and We Wish You a Merry Christmas, each in two styles. Pick one in the Music list, and press Listen to hear it. They are made by the program itself, so they are free to use and post anywhere."
+  "New: customer groups (Walk-in, Service, Facebook, Phone, Cars.com, Instagram, KBB, CarGurus, Autotrader, Carfax, or your own) and a Bring in a list button to load customers from a file.",
+  "New: a What to say button on each customer that writes a text, email or call script for you to send.",
+  "The instructions have a new Lotti AI section (owner test only)."
  ],
  "critical": false,
- "published": "2026-11-20"
+ "published": "2026-12-07"
 }
