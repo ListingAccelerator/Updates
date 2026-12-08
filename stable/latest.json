@@ -1,9 +1,9 @@
 {
- "version": "2.30.0",
+ "version": "2.31.0",
  "notes": [
-  "Lotti AI now knows the customer you have open. She says who it is and what to do next, asks warmly for a missing phone number, and keeps what you tell her on the customer's card. Press Tell Lotti what happened."
+  "Lotti AI now builds a profile of each customer: budget, timing, trade, who decides, likes, worries and personal details. Press What do I know about them? on a customer's card. She also lists what she still doesn't know and the next question to ask."
  ],
- "zip": "ListingAccelerator-2.30.0.zip",
- "sha256": "d0744cdd3abffcaff26b6b82f68850cfff800d76573313069e6e654ef3c79942",
+ "zip": "ListingAccelerator-2.31.0.zip",
+ "sha256": "efd8c79240f7fd519a2aa39daad244b1e1b5a9b385edb67a960241f89ad56387",
  "critical": false
 }
