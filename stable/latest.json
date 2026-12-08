@@ -1,9 +1,9 @@
 {
- "version": "2.29.0",
+ "version": "2.30.0",
  "notes": [
-  "Lotti AI now has a closing playbook. Ask her how to handle I need to think about it, talking to a spouse, payment worries, just looking, setting firm appointments and following up Marketplace leads. Updated every week."
+  "Lotti AI now knows the customer you have open. She says who it is and what to do next, asks warmly for a missing phone number, and keeps what you tell her on the customer's card. Press Tell Lotti what happened."
  ],
- "zip": "ListingAccelerator-2.29.0.zip",
- "sha256": "ba91d224fb1f4ed509cdb58b256fbe207ebfece8d14abb89a3306657b43d3491",
+ "zip": "ListingAccelerator-2.30.0.zip",
+ "sha256": "d0744cdd3abffcaff26b6b82f68850cfff800d76573313069e6e654ef3c79942",
  "critical": false
 }
