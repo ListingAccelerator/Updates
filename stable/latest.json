@@ -1,9 +1,9 @@
 {
- "version": "2.27.2",
+ "version": "2.28.0",
  "notes": [
-  "Ask Lotti now sees when each customer was added, so people who came in this week with no contact yet show up when you ask who you got in the last 7 days."
+  "Lotti AI now pops up on every screen. She greets you by name, answers any question about the program or selling, and has Take me there buttons. She never sends or changes anything."
  ],
- "zip": "ListingAccelerator-2.27.2.zip",
- "sha256": "6da8f8e4d8daf931389cc484047806595db676b342967f547db910bfe43f649b",
+ "zip": "ListingAccelerator-2.28.0.zip",
+ "sha256": "81608bd14c5d32ade2ada3c0bb7eb74384acd4d677db9a436b028ecaf2dbea11",
  "critical": false
 }
