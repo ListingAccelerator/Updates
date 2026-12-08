@@ -1,8 +1,8 @@
 {
- "version": "2.28.0",
- "zip": "ListingAccelerator-2.28.0.zip",
+ "version": "2.29.0",
+ "zip": "ListingAccelerator-2.29.0.zip",
  "notes": [
-  "Lotti AI now pops up on every screen. She greets you by name, answers any question about the program or selling, and has Take me there buttons. She never sends or changes anything."
+  "Lotti AI now has a closing playbook. Ask her how to handle I need to think about it, talking to a spouse, payment worries, just looking, setting firm appointments and following up Marketplace leads. Updated every week."
  ],
  "critical": false,
  "published": "2026-12-08"
