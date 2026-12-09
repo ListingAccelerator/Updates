@@ -1,9 +1,9 @@
 {
- "version": "2.25.29.17",
+ "version": "2.31.0.1",
  "notes": [
-  "The 'Another vehicle' box on a customer card now tells you when a stock number isn't on any of your stores' lists, and what to do, instead of staying blank."
+  "Lotti's face now shows on her chat box and on every answer. Page titles are bold, and the name Lotti AI is bold black."
  ],
- "zip": "ListingAccelerator-2.25.29.17.zip",
- "sha256": "895a8f22fe767e5670239cd0426a0e69c2afc74b0f99056981d7b638d0b83f54",
+ "zip": "ListingAccelerator-2.31.0.1.zip",
+ "sha256": "929a64e7a01867f389ae7971da6a7df2eb4c9be04c2f2e3469938921f285be94",
  "critical": false
 }
