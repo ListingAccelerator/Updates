@@ -1,9 +1,9 @@
 {
- "version": "2.31.1",
+ "version": "2.31.2",
  "notes": [
-  "Lotti's face now shows on her chat box and on every answer she gives. Page titles are bold, and the name Lotti AI is bold black."
+  "Lotti AI now sits at the top of every page in bold black, with her face. Press it to open her chat."
  ],
- "zip": "ListingAccelerator-2.31.1.zip",
- "sha256": "2b03cd1b16f59a1a341dc2c36360e5cb99dd9139fc9520eea3315156d1c9e187",
+ "zip": "ListingAccelerator-2.31.2.zip",
+ "sha256": "aca4dc70f39bb8a70882bdc6de617b6ac09e8f4973bf975f42dbd8564255f69b",
  "critical": false
 }
