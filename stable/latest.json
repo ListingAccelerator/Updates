@@ -1,9 +1,9 @@
 {
- "version": "2.31.0",
+ "version": "2.31.1",
  "notes": [
-  "Lotti AI now builds a profile of each customer: budget, timing, trade, who decides, likes, worries and personal details. Press What do I know about them? on a customer's card. She also lists what she still doesn't know and the next question to ask."
+  "Lotti's face now shows on her chat box and on every answer she gives. Page titles are bold, and the name Lotti AI is bold black."
  ],
- "zip": "ListingAccelerator-2.31.0.zip",
- "sha256": "efd8c79240f7fd519a2aa39daad244b1e1b5a9b385edb67a960241f89ad56387",
+ "zip": "ListingAccelerator-2.31.1.zip",
+ "sha256": "2b03cd1b16f59a1a341dc2c36360e5cb99dd9139fc9520eea3315156d1c9e187",
  "critical": false
 }
