@@ -1,9 +1,9 @@
 {
- "version": "2.31.2",
- "zip": "ListingAccelerator-2.31.2.zip",
+ "version": "2.31.3",
+ "zip": "ListingAccelerator-2.31.3.zip",
  "notes": [
-  "Lotti AI now sits at the top of every page in bold black, with her face. Press it to open her chat."
+  "Quick replies no longer say \"only\" about high-mileage cars. \"Only\" is used just for cars under 60,000 miles."
  ],
  "critical": false,
- "published": "2026-12-09"
+ "published": "2026-12-12"
 }
