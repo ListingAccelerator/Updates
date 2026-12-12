@@ -1,8 +1,9 @@
 {
- "version": "2.31.3",
- "zip": "ListingAccelerator-2.31.3.zip",
+ "version": "2.31.4",
+ "zip": "ListingAccelerator-2.31.4.zip",
  "notes": [
-  "Quick replies no longer say \"only\" about high-mileage cars. \"Only\" is used just for cars under 60,000 miles."
+  "New Inbox tab in the Chrome helper: open your Marketplace inbox, press Check my inbox, and it lists who is waiting on you, who left a phone number and who said stop. It only reads the list; it never sends anything.",
+  "Update the Chrome helper (chrome://extensions, round arrow) to see it."
  ],
  "critical": false,
  "published": "2026-12-12"
